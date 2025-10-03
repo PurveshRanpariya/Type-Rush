@@ -1,0 +1,615 @@
+[
+    {
+        "date": "2025-10-03 16:01:35",
+        "wpm": 26.2,
+        "cpm": 131.0,
+        "accuracy": 99.24,
+        "time": 60.0,
+        "rating": "\ud83c\udfc3 Average",
+        "message": "You're making progress!",
+        "original_text": "Human communication has transformed dramatically throughout history, beginning with primitive sounds and gestures used by early ancestors. Cave paintings represent humanity's first attempts at permanent information storage for future generations. Spoken language development allowed communities to share complex ideas and coordinate sophisticated activities like agriculture. Written alphabets revolutionized civilization by preserving laws, literature, and scientific discoveries across time and boundaries. The printing press democratized information by making books affordable and accessible to broader populations. Telegraph systems compressed time and distance, allowing messages to travel faster than physical messengers. Radio broadcasts brought news and entertainment directly into homes, creating shared cultural experiences. Television added visual elements that enhanced storytelling and fundamentally changed media consumption. The internet connected billions of devices in a global network enabling instant communication and collaboration. Social media platforms created new forms of human interaction while raising questions about privacy and authenticity. Modern technology continues to reshape how we connect, share information, and understand our world daily.",
+        "typed_text": "Human communication has transformed dramatically throughout history, beginning with primitive sounds and gestured used by early anc",
+        "test_mode": "timed",
+        "characters_typed": 131,
+        "mistakes": [
+            {
+                "position": 113,
+                "expected": "s",
+                "typed": "d",
+                "type": "wrong_char"
+            }
+        ]
+    },
+    {
+        "date": "2025-10-03 16:06:00",
+        "wpm": 29.76,
+        "cpm": 148.78,
+        "accuracy": 94.94,
+        "time": 31.86,
+        "rating": "\ud83c\udfc3 Average",
+        "message": "You're making progress!",
+        "original_text": "Regular exercise and a balanced diet are essential for maintaining good health.",
+        "typed_text": "Regular exercise and a balanced diet are essential g=frmaintaining good health.",
+        "test_mode": "normal",
+        "characters_typed": 79,
+        "mistakes": [
+            {
+                "position": 52,
+                "expected": "f",
+                "typed": "g",
+                "type": "wrong_char"
+            },
+            {
+                "position": 53,
+                "expected": "o",
+                "typed": "=",
+                "type": "wrong_char"
+            },
+            {
+                "position": 54,
+                "expected": "r",
+                "typed": "f",
+                "type": "wrong_char"
+            },
+            {
+                "position": 55,
+                "expected": " ",
+                "typed": "r",
+                "type": "wrong_char"
+            }
+        ]
+    },
+    {
+        "date": "2025-10-03 16:13:12",
+        "wpm": 19.77,
+        "cpm": 98.84,
+        "accuracy": 92.06,
+        "time": 38.24,
+        "rating": "\ud83d\udeb6 Beginner",
+        "message": "Keep practicing!",
+        "original_text": "The quick brown fox jumps over the lazy dog near the riverbank.",
+        "typed_text": "The qict bbrown fox jumps over the lazy dog near the riverbank.",
+        "test_mode": "normal",
+        "characters_typed": 63,
+        "mistakes": [
+            {
+                "position": 6,
+                "expected": "u",
+                "typed": "i",
+                "type": "wrong_char"
+            },
+            {
+                "position": 7,
+                "expected": "i",
+                "typed": "c",
+                "type": "wrong_char"
+            },
+            {
+                "position": 8,
+                "expected": "c",
+                "typed": "t",
+                "type": "wrong_char"
+            },
+            {
+                "position": 9,
+                "expected": "k",
+                "typed": " ",
+                "type": "wrong_char"
+            },
+            {
+                "position": 10,
+                "expected": " ",
+                "typed": "b",
+                "type": "wrong_char"
+            }
+        ]
+    },
+    {
+        "date": "2025-10-03 22:11:22",
+        "wpm": 27.4,
+        "cpm": 137.02,
+        "accuracy": 100.0,
+        "time": 37.22,
+        "rating": "\ud83c\udfc3 Average",
+        "message": "You're making progress!",
+        "original_text": "Learning new skills requires dedication, patience, and consistent practice over time.",
+        "typed_text": "Learning new skills requires dedication, patience, and consistent practice over time.",
+        "test_mode": "normal",
+        "characters_typed": 85,
+        "mistakes": []
+    },
+    {
+        "date": "2025-10-03 22:12:05",
+        "wpm": 26.91,
+        "cpm": 134.54,
+        "accuracy": 74.73,
+        "time": 30.32,
+        "rating": "\ud83d\udc22 Needs Practice",
+        "message": "Focus on accuracy first!",
+        "original_text": "Artificial intelligence and machine learning are transforming various industries worldwide.",
+        "typed_text": "Artificial intelligence and machine learning are transforming variou",
+        "test_mode": "normal",
+        "characters_typed": 68,
+        "mistakes": [
+            {
+                "type": "missing_chars",
+                "count": 23,
+                "message": "Missing 23 characters at the end"
+            }
+        ]
+    },
+    {
+        "date": "2025-10-03 22:14:19",
+        "wpm": 27.39,
+        "cpm": 136.96,
+        "accuracy": 90.7,
+        "time": 37.67,
+        "rating": "\ud83c\udfc3 Average",
+        "message": "You're making progress!",
+        "original_text": "Travel broadens your perspective and exposes you to different cultures and traditions.",
+        "typed_text": "Travel broadensmyour perspective and expose you too different cultures and traditions.",
+        "test_mode": "normal",
+        "characters_typed": 86,
+        "mistakes": [
+            {
+                "position": 16,
+                "expected": " ",
+                "typed": "m",
+                "type": "wrong_char"
+            },
+            {
+                "position": 44,
+                "expected": "s",
+                "typed": " ",
+                "type": "wrong_char"
+            },
+            {
+                "position": 45,
+                "expected": " ",
+                "typed": "y",
+                "type": "wrong_char"
+            },
+            {
+                "position": 46,
+                "expected": "y",
+                "typed": "o",
+                "type": "wrong_char"
+            },
+            {
+                "position": 47,
+                "expected": "o",
+                "typed": "u",
+                "type": "wrong_char"
+            },
+            {
+                "position": 48,
+                "expected": "u",
+                "typed": " ",
+                "type": "wrong_char"
+            },
+            {
+                "position": 49,
+                "expected": " ",
+                "typed": "t",
+                "type": "wrong_char"
+            },
+            {
+                "position": 50,
+                "expected": "t",
+                "typed": "o",
+                "type": "wrong_char"
+            }
+        ]
+    },
+    {
+        "date": "2025-10-03 22:15:13",
+        "wpm": 30.51,
+        "cpm": 152.53,
+        "accuracy": 95.0,
+        "time": 31.47,
+        "rating": "\ud83c\udfc3 Average",
+        "message": "You're making progress!",
+        "original_text": "Creative thinking and problem-solving skills are highly valued in the workplace.",
+        "typed_text": "Creative thinking and problem-solvong skills are highlu valued int he workplace.",
+        "test_mode": "normal",
+        "characters_typed": 80,
+        "mistakes": [
+            {
+                "position": 35,
+                "expected": "i",
+                "typed": "o",
+                "type": "wrong_char"
+            },
+            {
+                "position": 55,
+                "expected": "y",
+                "typed": "u",
+                "type": "wrong_char"
+            },
+            {
+                "position": 66,
+                "expected": " ",
+                "typed": "t",
+                "type": "wrong_char"
+            },
+            {
+                "position": 67,
+                "expected": "t",
+                "typed": " ",
+                "type": "wrong_char"
+            }
+        ]
+    },
+    {
+        "date": "2025-10-03 22:16:28",
+        "wpm": 24.6,
+        "cpm": 123.0,
+        "accuracy": 84.55,
+        "time": 60.0,
+        "rating": "\ud83c\udfc3 Average",
+        "message": "You're making progress!",
+        "original_text": "Human communication has transformed dramatically throughout history, beginning with primitive sounds and gestures used by early ancestors. Cave paintings represent humanity's first attempts at permanent information storage for future generations. Spoken language development allowed communities to share complex ideas and coordinate sophisticated activities like agriculture. Written alphabets revolutionized civilization by preserving laws, literature, and scientific discoveries across time and boundaries. The printing press democratized information by making books affordable and accessible to broader populations. Telegraph systems compressed time and distance, allowing messages to travel faster than physical messengers. Radio broadcasts brought news and entertainment directly into homes, creating shared cultural experiences. Television added visual elements that enhanced storytelling and fundamentally changed media consumption. The internet connected billions of devices in a global network enabling instant communication and collaboration. Social media platforms created new forms of human interaction while raising questions about privacy and authenticity. Modern technology continues to reshape how we connect, share information, and understand our world daily.",
+        "typed_text": "Human communication has transformed drmatically tthroughout history,\nbeginging with primitive sounds and gestured uswed bye",
+        "test_mode": "timed",
+        "characters_typed": 123,
+        "mistakes": [
+            {
+                "position": 39,
+                "expected": "a",
+                "typed": "m",
+                "type": "wrong_char"
+            },
+            {
+                "position": 40,
+                "expected": "m",
+                "typed": "a",
+                "type": "wrong_char"
+            },
+            {
+                "position": 41,
+                "expected": "a",
+                "typed": "t",
+                "type": "wrong_char"
+            },
+            {
+                "position": 42,
+                "expected": "t",
+                "typed": "i",
+                "type": "wrong_char"
+            },
+            {
+                "position": 43,
+                "expected": "i",
+                "typed": "c",
+                "type": "wrong_char"
+            },
+            {
+                "position": 44,
+                "expected": "c",
+                "typed": "a",
+                "type": "wrong_char"
+            },
+            {
+                "position": 45,
+                "expected": "a",
+                "typed": "l",
+                "type": "wrong_char"
+            },
+            {
+                "position": 47,
+                "expected": "l",
+                "typed": "y",
+                "type": "wrong_char"
+            },
+            {
+                "position": 48,
+                "expected": "y",
+                "typed": " ",
+                "type": "wrong_char"
+            },
+            {
+                "position": 49,
+                "expected": " ",
+                "typed": "t",
+                "type": "wrong_char"
+            },
+            {
+                "position": 69,
+                "expected": " ",
+                "typed": "\n",
+                "type": "wrong_char"
+            },
+            {
+                "position": 75,
+                "expected": "n",
+                "typed": "g",
+                "type": "wrong_char"
+            },
+            {
+                "position": 113,
+                "expected": "s",
+                "typed": "d",
+                "type": "wrong_char"
+            },
+            {
+                "position": 117,
+                "expected": "e",
+                "typed": "w",
+                "type": "wrong_char"
+            },
+            {
+                "position": 118,
+                "expected": "d",
+                "typed": "e",
+                "type": "wrong_char"
+            },
+            {
+                "position": 119,
+                "expected": " ",
+                "typed": "d",
+                "type": "wrong_char"
+            },
+            {
+                "position": 120,
+                "expected": "b",
+                "typed": " ",
+                "type": "wrong_char"
+            },
+            {
+                "position": 121,
+                "expected": "y",
+                "typed": "b",
+                "type": "wrong_char"
+            },
+            {
+                "position": 122,
+                "expected": " ",
+                "typed": "y",
+                "type": "wrong_char"
+            }
+        ]
+    },
+    {
+        "date": "2025-10-03 22:17:04",
+        "wpm": 35.41,
+        "cpm": 177.04,
+        "accuracy": 98.61,
+        "time": 24.4,
+        "rating": "\ud83c\udfc3 Average",
+        "message": "You're making progress!",
+        "original_text": "Practice makes perfect when learning to type faster and more accurately.",
+        "typed_text": "Practice makes perfect when learning to type faster and more accurately\n",
+        "test_mode": "normal",
+        "characters_typed": 72,
+        "mistakes": [
+            {
+                "position": 72,
+                "expected": ".",
+                "typed": "\n",
+                "type": "wrong_char"
+            }
+        ]
+    },
+    {
+        "date": "2025-10-03 22:17:46",
+        "wpm": 32.07,
+        "cpm": 160.37,
+        "accuracy": 86.42,
+        "time": 30.3,
+        "rating": "\ud83c\udfc3 Average",
+        "message": "You're making progress!",
+        "original_text": "Collaboration and teamwork are crucial for achieving success in any organization.",
+        "typed_text": "collaboration and teamwork are crucial fro achiveing success int anyorganizatipn.",
+        "test_mode": "normal",
+        "characters_typed": 81,
+        "mistakes": [
+            {
+                "position": 1,
+                "expected": "C",
+                "typed": "c",
+                "type": "wrong_char"
+            },
+            {
+                "position": 41,
+                "expected": "o",
+                "typed": "r",
+                "type": "wrong_char"
+            },
+            {
+                "position": 42,
+                "expected": "r",
+                "typed": "o",
+                "type": "wrong_char"
+            },
+            {
+                "position": 48,
+                "expected": "e",
+                "typed": "v",
+                "type": "wrong_char"
+            },
+            {
+                "position": 49,
+                "expected": "v",
+                "typed": "e",
+                "type": "wrong_char"
+            },
+            {
+                "position": 64,
+                "expected": " ",
+                "typed": "t",
+                "type": "wrong_char"
+            },
+            {
+                "position": 65,
+                "expected": "a",
+                "typed": " ",
+                "type": "wrong_char"
+            },
+            {
+                "position": 66,
+                "expected": "n",
+                "typed": "a",
+                "type": "wrong_char"
+            },
+            {
+                "position": 67,
+                "expected": "y",
+                "typed": "n",
+                "type": "wrong_char"
+            },
+            {
+                "position": 68,
+                "expected": " ",
+                "typed": "y",
+                "type": "wrong_char"
+            },
+            {
+                "position": 79,
+                "expected": "o",
+                "typed": "p",
+                "type": "wrong_char"
+            }
+        ]
+    },
+    {
+        "date": "2025-10-03 22:18:38",
+        "wpm": 26.17,
+        "cpm": 130.85,
+        "accuracy": 100.0,
+        "time": 39.43,
+        "rating": "\ud83c\udfc3 Average",
+        "message": "You're making progress!",
+        "original_text": "Travel broadens your perspective and exposes you to different cultures and traditions.",
+        "typed_text": "Travel broadens your perspective and exposes you to different cultures and traditions.",
+        "test_mode": "normal",
+        "characters_typed": 86,
+        "mistakes": []
+    },
+    {
+        "date": "2025-10-03 22:19:46",
+        "wpm": 30.09,
+        "cpm": 150.43,
+        "accuracy": 87.34,
+        "time": 30.31,
+        "rating": "\ud83c\udfc3 Average",
+        "message": "You're making progress!",
+        "original_text": "Regular exercise and a balanced diet are essential for maintaining good health.",
+        "typed_text": "Regular exercise and a balanced diet are essentil for mmaintaining good heal",
+        "test_mode": "normal",
+        "characters_typed": 76,
+        "mistakes": [
+            {
+                "position": 49,
+                "expected": "a",
+                "typed": "l",
+                "type": "wrong_char"
+            },
+            {
+                "position": 50,
+                "expected": "l",
+                "typed": " ",
+                "type": "wrong_char"
+            },
+            {
+                "position": 51,
+                "expected": " ",
+                "typed": "f",
+                "type": "wrong_char"
+            },
+            {
+                "position": 52,
+                "expected": "f",
+                "typed": "o",
+                "type": "wrong_char"
+            },
+            {
+                "position": 53,
+                "expected": "o",
+                "typed": "r",
+                "type": "wrong_char"
+            },
+            {
+                "position": 54,
+                "expected": "r",
+                "typed": " ",
+                "type": "wrong_char"
+            },
+            {
+                "position": 55,
+                "expected": " ",
+                "typed": "m",
+                "type": "wrong_char"
+            },
+            {
+                "type": "missing_chars",
+                "count": 3,
+                "message": "Missing 3 characters at the end"
+            }
+        ]
+    },
+    {
+        "date": "2025-10-03 22:20:22",
+        "wpm": 25.69,
+        "cpm": 128.46,
+        "accuracy": 83.12,
+        "time": 30.36,
+        "rating": "\ud83c\udfc3 Average",
+        "message": "You're making progress!",
+        "original_text": "Music has the power to evoke emotions and create lasting memories for people.",
+        "typed_text": "music has the power to evoke emotions and create lasting memories",
+        "test_mode": "normal",
+        "characters_typed": 65,
+        "mistakes": [
+            {
+                "position": 1,
+                "expected": "M",
+                "typed": "m",
+                "type": "wrong_char"
+            },
+            {
+                "type": "missing_chars",
+                "count": 12,
+                "message": "Missing 12 characters at the end"
+            }
+        ]
+    },
+    {
+        "date": "2025-10-03 22:20:57",
+        "wpm": 28.35,
+        "cpm": 141.75,
+        "accuracy": 87.5,
+        "time": 30.05,
+        "rating": "\ud83c\udfc3 Average",
+        "message": "You're making progress!",
+        "original_text": "Technology has revolutionized the way we communicate and work in modern society.",
+        "typed_text": "Technology has revolutinnized the way we communicate and work in modern",
+        "test_mode": "normal",
+        "characters_typed": 71,
+        "mistakes": [
+            {
+                "position": 24,
+                "expected": "o",
+                "typed": "n",
+                "type": "wrong_char"
+            },
+            {
+                "type": "missing_chars",
+                "count": 9,
+                "message": "Missing 9 characters at the end"
+            }
+        ]
+    },
+    {
+        "date": "2025-10-03 22:21:32",
+        "wpm": 31.64,
+        "cpm": 158.2,
+        "accuracy": 72.94,
+        "time": 30.34,
+        "rating": "\ud83d\udc22 Needs Practice",
+        "message": "Focus on accuracy first!",
+        "original_text": "Time management is a critical skill for balancing work and personal life effectively.",
+        "typed_text": "Time amnagement is a critical skill frombalancing work and persona life effictiv",
+        "test_mode": "normal",
+        "characters_typed": 80
+    }
+]

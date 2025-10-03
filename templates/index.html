@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏎️ Type-Rush - Ultimate Typing Game</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-rocket"></i>
+                <span>Type-Rush</span>
+            </div>
+            <div class="nav-links">
+                <a href="/" class="nav-link active">
+                    <i class="fas fa-gamepad"></i> Play
+                </a>
+                <a href="/statistics" class="nav-link">
+                    <i class="fas fa-trophy"></i> Leaderboard
+                </a>
+                <a href="/practice" class="nav-link">
+                    <i class="fas fa-target"></i> Training
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <div class="typing-container">
+            <div class="header-section">
+                <h1 class="title game-title">
+                    <i class="fas fa-rocket"></i>
+                    TYPE-RUSH
+                </h1>
+                <p class="subtitle">⚡ Master the Art of Lightning-Fast Typing ⚡</p>
+                <div class="game-stats">
+                    <div class="stat-badge">
+                        <i class="fas fa-fire"></i>
+                        <span id="streakCounter">0</span> Streak
+                    </div>
+                    <div class="stat-badge">
+                        <i class="fas fa-star"></i>
+                        <span id="levelDisplay">Level 1</span>
+                    </div>
+                    <div class="stat-badge">
+                        <i class="fas fa-coins"></i>
+                        <span id="scoreDisplay">0</span> Points
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game Mode Selection -->
+            <div class="config-section">
+                <div class="game-mode-selection">
+                    <div class="mode-card" id="normalTestBtn" data-mode="normal">
+                        <div class="mode-icon">
+                            <i class="fas fa-feather"></i>
+                        </div>
+                        <h3>Zen Mode</h3>
+                        <p>Take your time, focus on accuracy</p>
+                        <div class="mode-reward">🎯 Precision Master</div>
+                    </div>
+                    <div class="mode-card active" id="timedTestBtn" data-mode="timed">
+                        <div class="mode-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>Speed Rush</h3>
+                        <p>60 seconds of pure typing adrenaline!</p>
+                        <div class="mode-reward">⚡ Speed Demon</div>
+                    </div>
+                    <div class="mode-card" id="blitzTestBtn" data-mode="blitz">
+                        <div class="mode-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Blitz Mode</h3>
+                        <p>30-second lightning fast challenge!</p>
+                        <div class="mode-reward">🚀 Lightning Fingers</div>
+                    </div>
+                    <div class="mode-card" id="marathonTestBtn" data-mode="marathon">
+                        <div class="mode-icon">
+                            <i class="fas fa-mountain"></i>
+                        </div>
+                        <h3>Marathon</h3>
+                        <p>5-minute endurance challenge</p>
+                        <div class="mode-reward">🏔️ Endurance Champion</div>
+                    </div>
+                    <div class="mode-card" id="survivalTestBtn" data-mode="survival">
+                        <div class="mode-icon">
+                            <i class="fas fa-heart-broken"></i>
+                        </div>
+                        <h3>Survival Mode</h3>
+                        <p>3 lives! Each mistake reduces health</p>
+                        <div class="mode-reward">💀 Survivor</div>
+                    </div>
+                    <div class="mode-card" id="challengeTestBtn" data-mode="challenge">
+                        <div class="mode-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Challenge Mode</h3>
+                        <p>Daily challenges with special rewards</p>
+                        <div class="mode-reward">🏆 Champion</div>
+                    </div>
+                </div>
+                <div class="game-controls">
+                    <button id="newTestBtn" class="btn btn-game-primary">
+                        <i class="fas fa-play"></i> START GAME
+                    </button>
+                    <div class="timer-display">
+                        <i class="fas fa-stopwatch"></i>
+                        <span id="timer">Ready!</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game Arena -->
+            <div class="game-arena" id="testSection" style="display: none;">
+                <div class="arena-header">
+                    <div class="player-status">
+                        <div class="health-bar">
+                            <div class="health-fill" id="healthFill"></div>
+                            <span class="health-label">💚 HEALTH</span>
+                        </div>
+                        <div class="combo-counter">
+                            <span class="combo-label">🔥 COMBO</span>
+                            <span id="comboCount">0x</span>
+                        </div>
+                    </div>
+                    <div class="arena-timer">
+                        <div id="gameTimer" class="game-timer">⏱️ READY TO BATTLE</div>
+                    </div>
+                </div>
+
+                <div class="text-display game-text" id="textDisplay">
+                    <div class="loading">
+                        <i class="fas fa-rocket fa-spin"></i>
+                        🚀 Preparing your mission...
+                    </div>
+                </div>
+                
+                <div class="input-section battle-zone">
+                    <textarea 
+                        id="typingInput" 
+                        class="game-input"
+                        placeholder="⚡ Power up your fingers and dominate the keyboard! ⚡" 
+                        disabled
+                        rows="4"
+                    ></textarea>
+                    <div class="input-info battle-info">
+                        <span class="battle-counter">📊 <span id="charCount">0</span> / <span id="totalChars">0</span> targets eliminated</span>
+                    </div>
+                </div>
+
+                <div class="progress-section battle-progress">
+                    <div class="progress-bar energy-bar">
+                        <div class="progress-fill energy-fill" id="progressFill"></div>
+                        <span class="progress-label">🚀 MISSION PROGRESS</span>
+                    </div>
+                    <div class="battle-stats">
+                        <div class="stat-card speed-card">
+                            <div class="stat-icon">⚡</div>
+                            <div class="stat-value" id="liveWpm">0</div>
+                            <div class="stat-label">WPM</div>
+                        </div>
+                        <div class="stat-card accuracy-card">
+                            <div class="stat-icon">🎯</div>
+                            <div class="stat-value" id="liveAccuracy">100%</div>
+                            <div class="stat-label">ACCURACY</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <div class="results-section" id="resultsSection" style="display: none;">
+                <div class="results-header">
+                    <h2><i class="fas fa-trophy"></i> Test Results</h2>
+                </div>
+                
+                <div class="results-grid">
+                    <div class="result-card">
+                        <div class="result-icon">
+                            <i class="fas fa-tachometer-alt"></i>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-label">Words Per Minute</div>
+                            <div class="result-value" id="resultWpm">--</div>
+                        </div>
+                    </div>
+                    
+                    <div class="result-card">
+                        <div class="result-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-label">Accuracy</div>
+                            <div class="result-value" id="resultAccuracy">--%</div>
+                        </div>
+                    </div>
+                    
+                    <div class="result-card">
+                        <div class="result-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-label">Time</div>
+                            <div class="result-value" id="resultTime">--s</div>
+                        </div>
+                    </div>
+                    
+                    <div class="result-card">
+                        <div class="result-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-label">Rating</div>
+                            <div class="result-value" id="resultRating">--</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="result-message" id="resultMessage">
+                    <i class="fas fa-lightbulb"></i>
+                    <span></span>
+                </div>
+
+                <div class="mistakes-section" id="mistakesSection">
+                    <h3><i class="fas fa-search"></i> Detailed Analysis</h3>
+                    <div class="mistakes-content" id="mistakesContent"></div>
+                </div>
+
+                <div class="result-actions">
+                    <button id="retryBtn" class="btn btn-primary">
+                        <i class="fas fa-redo"></i> Try Again
+                    </button>
+                    <button id="viewStatsBtn" class="btn btn-secondary">
+                        <i class="fas fa-chart-line"></i> View Statistics
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎯 Practice Mode - Typing Speed Test</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-keyboard"></i>
+                <span>TypingSpeed</span>
+            </div>
+            <div class="nav-links">
+                <a href="/" class="nav-link">
+                    <i class="fas fa-home"></i> Test
+                </a>
+                <a href="/statistics" class="nav-link">
+                    <i class="fas fa-chart-bar"></i> Statistics
+                </a>
+                <a href="/practice" class="nav-link active">
+                    <i class="fas fa-dumbbell"></i> Practice
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-container">
+        <div class="typing-container">
+            <div class="header-section">
+                <h1 class="title">
+                    <i class="fas fa-dumbbell"></i>
+                    Practice Mode
+                </h1>
+                <p class="subtitle">Improve your typing skills with custom practice</p>
+            </div>
+
+            <!-- Practice Mode Selection -->
+            <div class="practice-modes" id="practiceModes">
+                <div class="mode-grid">
+                    <div class="mode-card" data-mode="quick">
+                        <div class="mode-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>Quick Practice</h3>
+                        <p>Short texts for quick typing practice sessions</p>
+                        <div class="mode-features">
+                            <span class="feature">• Short sentences</span>
+                            <span class="feature">• Common words</span>
+                            <span class="feature">• 2-3 minutes</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mode-card" data-mode="custom">
+                        <div class="mode-icon">
+                            <i class="fas fa-edit"></i>
+                        </div>
+                        <h3>Custom Text</h3>
+                        <p>Practice with your own text or specific content</p>
+                        <div class="mode-features">
+                            <span class="feature">• Your own text</span>
+                            <span class="feature">• Any length</span>
+                            <span class="feature">• Personalized</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mode-card" data-mode="random">
+                        <div class="mode-icon">
+                            <i class="fas fa-random"></i>
+                        </div>
+                        <h3>Random Text</h3>
+                        <p>Practice with random texts from our collection</p>
+                        <div class="mode-features">
+                            <span class="feature">• Varied content</span>
+                            <span class="feature">• Different topics</span>
+                            <span class="feature">• Surprise practice</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Custom Text Input -->
+            <div class="custom-text-section" id="customTextSection" style="display: none;">
+                <div class="custom-text-header">
+                    <h3><i class="fas fa-edit"></i> Enter Your Custom Text</h3>
+                    <p>Type or paste the text you want to practice with</p>
+                </div>
+                
+                <div class="custom-text-input">
+                    <textarea 
+                        id="customTextArea" 
+                        placeholder="Enter your custom text here... (minimum 20 characters)"
+                        rows="6"
+                    ></textarea>
+                    <div class="custom-text-info">
+                        <span id="customCharCount">0</span> characters
+                    </div>
+                </div>
+                
+                <div class="custom-text-actions">
+                    <button id="startCustomTest" class="btn btn-primary" disabled>
+                        <i class="fas fa-play"></i> Start Practice
+                    </button>
+                    <button id="backToModes" class="btn btn-secondary">
+                        <i class="fas fa-arrow-left"></i> Back to Modes
+                    </button>
+                </div>
+            </div>
+
+            <!-- Practice Test Area (reuse from main test) -->
+            <div class="test-section" id="practiceTestSection" style="display: none;">
+                <div class="practice-header">
+                    <h3><i class="fas fa-dumbbell"></i> Practice Session</h3>
+                    <div class="practice-timer">
+                        <i class="fas fa-clock"></i>
+                        <span id="practiceTimer">0.00s</span>
+                    </div>
+                </div>
+                
+                <div class="text-display" id="practiceTextDisplay">
+                    <div class="loading">
+                        <i class="fas fa-spinner fa-spin"></i>
+                        Loading text...
+                    </div>
+                </div>
+                
+                <div class="input-section">
+                    <textarea 
+                        id="practiceTypingInput" 
+                        placeholder="Start typing here..." 
+                        disabled
+                        rows="4"
+                    ></textarea>
+                    <div class="input-info">
+                        <span id="practiceCharCount">0</span> / <span id="practiceTotalChars">0</span> characters
+                    </div>
+                </div>
+
+                <div class="progress-section">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="practiceProgressFill"></div>
+                    </div>
+                    <div class="live-stats">
+                        <div class="stat">
+                            <span class="stat-label">WPM</span>
+                            <span class="stat-value" id="practiceLiveWpm">0</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Accuracy</span>
+                            <span class="stat-value" id="practiceLiveAccuracy">100%</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="practice-actions">
+                    <button id="stopPractice" class="btn btn-secondary">
+                        <i class="fas fa-stop"></i> Stop Practice
+                    </button>
+                    <button id="newPracticeTest" class="btn btn-primary">
+                        <i class="fas fa-refresh"></i> New Practice
+                    </button>
+                </div>
+            </div>
+
+            <!-- Practice Results -->
+            <div class="results-section" id="practiceResultsSection" style="display: none;">
+                <div class="results-header">
+                    <h2><i class="fas fa-flag-checkered"></i> Practice Complete!</h2>
+                    <p>Great job! Here's how you performed:</p>
+                </div>
+                
+                <div class="results-grid">
+                    <div class="result-card">
+                        <div class="result-icon">
+                            <i class="fas fa-tachometer-alt"></i>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-label">Words Per Minute</div>
+                            <div class="result-value" id="practiceResultWpm">--</div>
+                        </div>
+                    </div>
+                    
+                    <div class="result-card">
+                        <div class="result-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-label">Accuracy</div>
+                            <div class="result-value" id="practiceResultAccuracy">--%</div>
+                        </div>
+                    </div>
+                    
+                    <div class="result-card">
+                        <div class="result-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-label">Time</div>
+                            <div class="result-value" id="practiceResultTime">--s</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="practice-result-actions">
+                    <button id="anotherPractice" class="btn btn-primary">
+                        <i class="fas fa-redo"></i> Practice Again
+                    </button>
+                    <a href="/" class="btn btn-secondary">
+                        <i class="fas fa-keyboard"></i> Take Official Test
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/practice.js') }}"></script>
+</body>
+</html>
